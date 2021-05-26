@@ -18,10 +18,11 @@ In the context of our app, a fee is something you have to pay to a shared wallet
 ## How do you get fees?
 
 So you were too late to the latest meeting with your friends, what now?<br/>
-The group leader can ask you to pay either a set or custom amount of money to the shared wallet. This will be tracked inside the group and you can pay anytime you want?
+The group leader can ask you to pay either a set or custom amount of money to the shared wallet. This will be tracked inside the group and you can pay anytime you want.
 
 ## Multi device implementation
 
+For the future we planned to change the concept to a multi device Application where you can have multiple accounts joining a group.
 
 
 ## Members
