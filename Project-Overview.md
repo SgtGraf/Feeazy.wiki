@@ -4,16 +4,25 @@ Welcome to the Feeasy wiki!
 
 The idea of our App is to easily track and manage "**fees**" among your friends or family. Hence the name feeasy.
 
+## Basic idea
+
+We decided to implement an app version of a "shared wallet". For example, you have a group of friends and all of you contribute to a shared wallet. After an amount of time, you can decide to collect all the money and use it for a city trip.
+<br/>Note: You don't have to actually pay money, its just for bookkeeping purposes. 
+
 
 ## But what are fees?
 
-In the context of our app, a fee is something you have to pay to a community wallet inside your group.<br/>For example for coming to late or not returning money on time. 
+In the context of our app, a fee is something you have to pay to a shared wallet inside your group.<br/>For example for coming to late or not returning money on time. 
 
 
 ## How do you get fees?
 
 So you were too late to the latest meeting with your friends, what now?<br/>
-A group member can nominate you to pay an amount (either preset inside the group or custom amounts). If the majority agrees to your fee, it will get tracked inside the group and you can pay to the group wallet anytime you want.
+The group leader can ask you to pay either a set or custom amount of money to the shared wallet. This will be tracked inside the group and you can pay anytime you want?
+
+## Multi device implementation
+
+
 
 ## Members
 * Roman Graf
